@@ -14,6 +14,26 @@
 
 <details>
 
+<summary>C#</summary>
+
+<details>
+
+<summary>TCP通信</summary>
+
+[[C#]TCP通信 - 送信](./TI_CS_TcpSend)
+
+</details>
+
+</details>
+
+<details>
+
+<summary>Java</summary>
+
+</details>
+
+<details>
+
 <summary>その他</summary>
 
 [Githubのwikiでページをカテゴリー分けする](./TI_wiki)
