@@ -1,6 +1,7 @@
-[Home](Home)<br>
+[Home](Home)
+
 <details>
 <summary>test</summary>
 
-[test](./test_dir/test)<br>
+[test](./test)
 </details>
