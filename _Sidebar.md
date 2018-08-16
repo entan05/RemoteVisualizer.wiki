@@ -22,6 +22,8 @@
 
 [[C#]TCP通信 - 送信](./TI_CS_TcpSend)
 
+[[C#]TCP通信 - 受信](./TI_CS_TcpReceive)
+
 </details>
 
 </details>
