@@ -16,7 +16,7 @@
 
 <summary>その他</summary>
 
-[Githubのwikiで階層構造的に表示する](./TI_wiki)
+[Githubのwikiでページをカテゴリー分けする](./TI_wiki)
 
 </details>
 
