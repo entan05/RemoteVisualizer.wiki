@@ -47,6 +47,12 @@
 
 <summary>Java</summary>
 
+<!-- ** TCP通信 -->
+
+<details>
+
+<summary>TCP通信</summary>
+
 [[Java]TCP通信 - 送信](./TI_JAVA_TcpSend)
 
 [[Java]TCP通信 - 受信](./TI_JAVA_TcpReceive)
@@ -55,16 +61,26 @@
 
 </details>
 
+</details>
+
 <!-- * Android -->
 <details>
 
 <summary>Android</summary>
+
+<!-- ** TCP通信 -->
+
+<details>
+
+<summary>TCP通信</summary>
 
 [[Android]TCP通信 - 送信](./TI_ANDROID_TcpSend)
 
 [[Android]TCP通信 - 受信](./TI_ANDROID_TcpReceive)
 
 [[Android]TCP通信 - 送受信](./TI_ANDROID_TcpSendAndReceive)
+
+</details>
 
 </details>
 
