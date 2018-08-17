@@ -15,4 +15,5 @@
 |運用||OP|
 |技術調査|C#|TI_CS|
 ||Java|TI_JAVA|
+||Android|TI_ANDROID|
 ||Other|TI|
