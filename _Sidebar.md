@@ -40,6 +40,8 @@
 
 </details>
 
+[他アプリケーションの画面取得方法](./TI_CS_OtherProcessCapture)
+
 </details>
 
 <!-- * Java -->
