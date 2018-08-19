@@ -42,6 +42,8 @@
 
 [他アプリケーションの画面取得方法](./TI_CS_OtherProcessCapture)
 
+[画像→base64への変換方法](./TI_CS_ConvertImage2Base64)
+
 </details>
 
 <!-- * Java -->
